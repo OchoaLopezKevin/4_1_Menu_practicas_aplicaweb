@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> <!-- Tipo de idioma-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Menu Practicas   </title>
+    <link rel="stylesheet" href="static/css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Menu de Aplicaciones web Practicas</h1>
+    </header>
+    <div class="alumno_card">
+        <img src="static/assets/images/fotoproyefcto.jpeg" alt="">
+        <h1>
+            Ochoa Lopez Kevin Abraham    
+        </h1>
+        <p>DS4-1 Aplicaciones Web</p>
+        <!--- Botib de selecciona un Mes -->
+        <div class="dropdown">
+            <button class="dropbtn" onclick="ocultarLista()">Selecciona un Mes</button>
+            <div class="dropdown-conten mes">
+                <button onclick="mostrarTareas('Septiembre')">Septiembre</button>
+                <button onclick="mostrarTareas('Octubre')">Octubre</button>
+                <button onclick="mostrarTareas('Noviembre')">Noviembre</button>
+            </div>
+        </div>
+        <ul id="lista-tareas" class="tareas Oculto">
+
+        </ul>
+    </div>
+<!---- Area de retroalimentacion ---->
+<div class="retro-container">
+    <label for="comentario"> Tu comentario</label>
+    <textarea id="comentario" rows="4" cols="50" placeholder="escribe tu retroalimentacion..."></textarea>
+<!----- Boton en renglon aparte----->
+    <div class="boton-container">
+        <button onclick="mostrarMensaje()"> Envira retroalimentacion </button>
+    </div>
+</div>
+<footer>
+<!--- Pie De Pagina -->
+    <p> ©2025 Menu clase - Ochoa Lopez Kevin Abraham </p>
+</footer>
+<script src="static/js/script.js"></script>
+</body>
+
+</html>
